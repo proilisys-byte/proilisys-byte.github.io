@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://proilisys-byte.github.io/sitemap.xml

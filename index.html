@@ -1,0 +1,666 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>성주희 | 반도체 FAB 33년 · 강사 · 자문</title>
+<meta name="description" content="반도체 FAB 생산·운영 33년. 삼성전자 10년·페어차일드 12년·온세미 11년, 부천 온세미 8인치 FAB 건설부터 양산 안정화까지 생산관리 TFT 리더. EPI(에피택시)~EDS(전기적 다이 선별) 전공정 운영, 월 8만 장 산출 기준. 반도체 공정·직무 교육, FAB 생산관리 자문, ISO·ESG 기준 현장 진단, 데이터 기반 생산성 향상 혁신활동.">
+<meta name="author" content="성주희">
+<meta name="theme-color" content="#04070d">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://proilisys-byte.github.io/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="성주희 · 반도체 FAB 강사·자문">
+<meta property="og:title" content="성주희 | 반도체 FAB 33년 · 강사 · 자문">
+<meta property="og:description" content="33년 반도체 FAB 생산·운영 현장의 전문성을 강의와 자문으로. 체계적인 공정·직무 교육 · FAB 생산관리 자문 · ISO·ESG 기준 현장 진단 · 생산성 향상·원가절감 혁신활동.">
+<meta property="og:locale" content="ko_KR">
+<meta property="og:url" content="https://proilisys-byte.github.io/">
+<meta property="og:image" content="https://proilisys-byte.github.io/og-image.png">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="성주희 · 반도체 FAB 33년 — 강사 · 자문">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="성주희 | 반도체 FAB 33년 · 강사 · 자문">
+<meta name="twitter:description" content="33년 반도체 FAB 생산·운영 현장의 전문성을 강의와 자문으로. 공정·직무 교육 · FAB 생산관리 자문 · ISO·ESG 기준 현장 진단.">
+<meta name="twitter:image" content="https://proilisys-byte.github.io/og-image.png">
+
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/variable/pretendardvariable-dynamic-subset.min.css">
+<link rel="stylesheet" href="styles.css?v=20261202c">
+<script>document.documentElement.classList.add('js');</script>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23070d18'/%3E%3Ccircle cx='16' cy='16' r='9' fill='none' stroke='%235fe3ff' stroke-width='1.4'/%3E%3Cpath d='M7 16h18M16 7v18' stroke='%235fe3ff' stroke-width='.7' opacity='.5'/%3E%3C/svg%3E">
+<script type="importmap">
+{
+  "imports": {
+    "three": "./vendor/three/three.module.min.js",
+    "three/addons/": "./vendor/three/addons/"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Person",
+  "name": "성주희",
+  "alternateName": "Sung Ju Hui",
+  "jobTitle": "반도체 FAB 생산·운영 전문가 · 강사 · 자문",
+  "description": "반도체 FAB 생산·운영 33년. 삼성전자·페어차일드·온세미에서 생산과 라인 운영을 맡았고, 부천 온세미 8인치 FAB 건설부터 양산 안정화까지 생산관리 TFT 리더로 수행했습니다. 현재는 반도체 공정·직무 교육, FAB 생산관리 자문, ISO·ESG 기준 현장 진단을 하고 있습니다.",
+  "url": "https://proilisys-byte.github.io/",
+  "image": "https://proilisys-byte.github.io/og-image.png",
+  "email": "proalismart@gmail.com",
+  "telephone": "+82-10-2650-8835",
+  "nationality": "KR",
+  "address": { "@type": "PostalAddress", "addressCountry": "KR" },
+  "hasOccupation": {
+    "@type": "Occupation",
+    "name": "반도체 공정·직무 교육 강사 · FAB 생산관리 자문",
+    "occupationLocation": { "@type": "Country", "name": "대한민국" }
+  },
+  "knowsAbout": [
+    "반도체 8대 공정",
+    "FAB 생산관리",
+    "EPI(에피택시)",
+    "EDS(전기적 다이 선별)",
+    "WLBI(웨이퍼 레벨 번인)",
+    "생산성 향상",
+    "원가 절감",
+    "ISO 9001",
+    "ISO 14001",
+    "ISO 45001",
+    "ESG",
+    "TPM",
+    "TQC",
+    "SQC"
+  ],
+  "alumniOf": { "@type": "CollegeOrUniversity", "name": "고려사이버대학교 디지털경영학과" },
+  "hasCredential": [
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "ISO 9001 선임심사원(품질)" },
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "ISO 14001 선임심사원(환경)" },
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "ISO 45001 선임심사원(안전보건)" },
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "ESG 심사원" },
+    { "@type": "EducationalOccupationalCredential", "credentialCategory": "certification", "name": "채용전문 면접관" }
+  ],
+  "award": "국무총리 표창(2015, 반도체 산업 발전 공적)",
+  "sameAs": []
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#main">본문으로 건너뛰기</a>
+
+<div class="bg-layer" aria-hidden="true">
+  <div class="bg-grid"></div>
+  <div class="bg-glow bg-glow--cyan"></div>
+  <div class="bg-glow bg-glow--gold"></div>
+  <div class="bg-noise"></div>
+</div>
+
+<header class="topbar" id="topbar">
+  <div class="topbar__in">
+    <a class="brand" href="#top">
+      <span class="brand__mark" aria-hidden="true"></span>
+      <span class="brand__txt">성주희<em>반도체 FAB · 강사 · 자문</em></span>
+    </a>
+    <nav class="nav" aria-label="주요 섹션">
+      <a href="#capabilities">역량</a>
+      <a href="#career">경력</a>
+      <a href="#curriculum">강의</a>
+      <a href="#results">성과</a>
+      <a href="#credentials">자격·수상</a>
+      <a href="#approach">진행</a>
+    </nav>
+    <a class="btn btn--ghost btn--sm topbar__cta" href="#contact">강의·자문 문의</a>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ============================= HERO ============================= -->
+<section class="hero" id="top">
+  <div class="hero__inner">
+    <div class="hero__copy">
+      <p class="eyebrow reveal"><span class="dot"></span>반도체 FAB 생산·운영 33년</p>
+      <h1 class="reveal" style="--d:.05s">
+        33년 FAB 현장<br>
+        <span class="hl">그 전문성을 강의와 자문으로</span>
+      </h1>
+      <p class="hero__lead reveal" style="--d:.12s">
+        1990년 11월부터 2023년 8월까지 삼성전자·페어차일드·온세미에서 반도체 FAB 생산·운영을 맡았습니다.
+        부천 온세미 8인치 FAB의 건설부터 양산 안정화까지 생산관리 TFT 리더로 수행했고,
+        지금은 체계적인 공정·직무 교육과 FAB 생산관리 자문, ISO·ESG 기준 현장 진단을 제공합니다.
+      </p>
+
+      <ul class="hero__facts reveal" style="--d:.18s">
+        <li><b>33년</b><span>반도체 FAB 생산·운영</span></li>
+        <li><b>ISO·ESG</b><span>선임심사원 3종 · ESG 심사원</span></li>
+        <li><b>2015</b><span>국무총리 표창</span></li>
+      </ul>
+
+      <div class="hero__actions reveal" style="--d:.24s">
+        <a class="btn btn--primary" href="#capabilities">
+          네 가지 영역 보기
+          <svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 4l4 4-4 4"/></svg>
+        </a>
+        <a class="btn btn--ghost" href="#contact">강의·자문 문의</a>
+        <a class="btn btn--ghost btn--call" href="tel:+821026508835">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M4.6 3.2h2.9l1.4 3.3-1.9 1.4a9.4 9.4 0 0 0 4.7 4.7l1.4-1.9 3.3 1.4v2.9a1.5 1.5 0 0 1-1.6 1.5A12.6 12.6 0 0 1 3.1 4.8a1.5 1.5 0 0 1 1.5-1.6Z"/></svg>
+          010-2650-8835
+        </a>
+      </div>
+    </div>
+
+    <div class="hero__stage" id="stage">
+      <div class="stage__frame" id="stageFrame">
+        <canvas id="wafer-canvas" aria-label="회전하는 3D 실리콘 웨이퍼와 네 개의 역량 노드" role="img"></canvas>
+
+        <!-- WebGL이 없을 때 보이는 정적 그래픽 -->
+        <div class="wafer-fallback" aria-hidden="true"><span></span><i></i><b></b></div>
+
+        <!-- 3D 노드 라벨 (JS가 위치를 투영) -->
+        <div class="node-labels" id="nodeLabels">
+          <button class="node-label" type="button" data-node="0">
+            <span class="node-label__idx">01</span><span class="node-label__name">FAB 양산운영</span>
+          </button>
+          <button class="node-label" type="button" data-node="1">
+            <span class="node-label__idx">02</span><span class="node-label__name">공정·직무교육</span>
+          </button>
+          <button class="node-label" type="button" data-node="2">
+            <span class="node-label__idx">03</span><span class="node-label__name">ISO·ESG 기준</span>
+          </button>
+          <button class="node-label" type="button" data-node="3">
+            <span class="node-label__idx">04</span><span class="node-label__name">생산혁신 현장적용</span>
+          </button>
+        </div>
+
+        <p class="stage__hint">
+          <svg viewBox="0 0 20 20" aria-hidden="true"><path d="M10 3v6M10 3 7.6 5.6M10 3l2.4 2.6M4 11.5v3.2A2.3 2.3 0 0 0 6.3 17h7.4A2.3 2.3 0 0 0 16 14.7v-3.2"/></svg>
+          드래그로 회전 · 휠·두 손가락으로 확대
+        </p>
+        <div class="stage__corner stage__corner--tl" aria-hidden="true"></div>
+        <div class="stage__corner stage__corner--br" aria-hidden="true"></div>
+      </div>
+
+      <div class="stage__control">
+        <div class="tabs" role="tablist" aria-label="역량 선택">
+          <button class="tab" role="tab" type="button" data-cap="0" aria-selected="true" aria-controls="focus-card" id="tab-0">01 양산운영</button>
+          <button class="tab" role="tab" type="button" data-cap="1" aria-selected="false" aria-controls="focus-card" id="tab-1">02 직무교육</button>
+          <button class="tab" role="tab" type="button" data-cap="2" aria-selected="false" aria-controls="focus-card" id="tab-2">03 ISO·ESG</button>
+          <button class="tab" role="tab" type="button" data-cap="3" aria-selected="false" aria-controls="focus-card" id="tab-3">04 생산혁신</button>
+        </div>
+
+        <div class="focus-card glass" id="focus-card" role="tabpanel" aria-labelledby="tab-0" aria-live="polite" tabindex="0">
+          <div class="focus-card__head">
+            <span class="focus-card__num" id="focus-num">01</span>
+            <h2 class="focus-card__title" id="focus-title">FAB 양산운영</h2>
+          </div>
+          <p class="focus-card__text" id="focus-text">
+            생산관리 TFT 리더로서 라인 셋업과 Ramp-up, EPI(에피택시)부터 EDS(전기적 다이 선별)까지 전공정 운영을 총괄하며 월 8만 장 산출 기준의 라인을 운영했습니다.
+          </p>
+          <a class="focus-card__link" id="focus-link" href="#cap-0">자세히 보기 <span aria-hidden="true">→</span></a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div class="hero__scroll" aria-hidden="true"><span></span>SCROLL</div>
+</section>
+
+<!-- ============================= 01 역량 ============================= -->
+<section class="section" id="capabilities">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num reveal">01 <i></i> 역량</p>
+      <h2 class="sec-title reveal" style="--d:.05s">네 가지 전문 영역</h2>
+      <p class="sec-lead reveal" style="--d:.1s">
+        반도체 FAB 생산·운영 현장에서 쌓은 전문성을 네 영역으로 나누었습니다. 교육은 공정 원리와 현장 적용을 함께 다루고, 자문은 현재 라인에서 확인되는 지표와 병목에서 출발합니다.
+      </p>
+    </header>
+
+    <div class="cap-grid">
+      <article class="cap glass reveal" id="cap-0" data-cap-card="0">
+        <div class="cap__top">
+          <span class="cap__num">01</span>
+          <span class="cap__tag">생산·운영</span>
+        </div>
+        <h3 class="cap__title">FAB 양산운영</h3>
+        <p class="cap__desc">라인 셋업부터 Ramp-up, 양산 안정화까지 생산 구조와 지표로 목표를 관리해 왔습니다.</p>
+        <ul class="cap__list">
+          <li>교대조 운영·인력 배치·생산 지표 관리</li>
+          <li>월 8만 장 산출 기준 라인 운영</li>
+          <li>라인 설립, Manual → Auto 자동화, Ramp-up 수행</li>
+          <li>EPI(에피택시)~EDS(전기적 다이 선별) FAB 전공정 운영</li>
+        </ul>
+      </article>
+
+      <article class="cap glass reveal" id="cap-1" data-cap-card="1" style="--d:.06s">
+        <div class="cap__top">
+          <span class="cap__num">02</span>
+          <span class="cap__tag">교육</span>
+        </div>
+        <h3 class="cap__title">공정·직무교육</h3>
+        <p class="cap__desc">8대 공정의 원리와 전·후공정 연계 구조를 현장 언어로 구조화하여 전달합니다.</p>
+        <ul class="cap__list">
+          <li>반도체 8대 공정 흐름과 전·후공정 연결 구조</li>
+          <li>신입사원·마이스터고 졸업(예정)자·직무전환자 맞춤 설계</li>
+          <li>참여형 진행: 공정 퀴즈, 실습 키트, 라인 상황 사례</li>
+          <li>후공정·패키징(3D Packaging, HBM 등) 개요</li>
+        </ul>
+      </article>
+
+      <article class="cap glass reveal" id="cap-2" data-cap-card="2" style="--d:.12s">
+        <div class="cap__top">
+          <span class="cap__num">03</span>
+          <span class="cap__tag">기준·심사</span>
+        </div>
+        <h3 class="cap__title">ISO·ESG 기준 점검</h3>
+        <p class="cap__desc">문서와 현장 사이의 간극을 국제 기준에 비추어 점검합니다.</p>
+        <ul class="cap__list">
+          <li>ISO 9001(품질) · 14001(환경) · 45001(안전보건) 선임심사원</li>
+          <li>ESG 심사원</li>
+          <li>심사 기준 관점에서 문서·기록·현장 대응 정리</li>
+          <li>현장 운영 방식과 기준 요구사항 간 차이 점검</li>
+        </ul>
+      </article>
+
+      <article class="cap glass reveal" id="cap-3" data-cap-card="3" style="--d:.18s">
+        <div class="cap__top">
+          <span class="cap__num">04</span>
+          <span class="cap__tag">자문</span>
+        </div>
+        <h3 class="cap__title">생산혁신 현장적용</h3>
+        <p class="cap__desc">현장에서 확인한 병목을 캐파 확대·원가 절감·업무 전산화로 연결해 온 방식을 자문합니다.</p>
+        <ul class="cap__list">
+          <li>현장 병목 발굴: 작업자 VOC(현장 개선 요청)와 공정 지표로 병목 구간 도출</li>
+          <li>공정 캐파 확대: WLBI(웨이퍼 레벨 번인) 공정 캐파 35% 향상</li>
+          <li>원가 절감: 패킹 구조 개선으로 연 $525K (2020년 기준 약 6억~7억 원) 절감</li>
+          <li>전산화·자동화: 재고·공급 전산화, 레시피 입력 자동화</li>
+        </ul>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= 02 경력 ============================= -->
+<section class="section section--alt" id="career">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num reveal">02 <i></i> 경력</p>
+      <h2 class="sec-title reveal" style="--d:.05s">33년의 반도체 생산·운영</h2>
+      <p class="sec-lead reveal" style="--d:.1s">
+        1990년 11월부터 2023년 8월까지, 삼성전자·페어차일드·온세미에서 반도체 생산과 라인 운영을 맡았습니다.
+      </p>
+    </header>
+
+    <div class="career">
+      <ol class="timeline">
+        <li class="tl reveal">
+          <div class="tl__year">1990.11 – 2023.08</div>
+          <div class="tl__body">
+            <h3>반도체 FAB 생산·운영</h3>
+            <p>33년</p>
+          </div>
+        </li>
+        <li class="tl reveal" style="--d:.05s">
+          <div class="tl__year">삼성전자 · 10년</div>
+          <div class="tl__body">
+            <h3>생산 대리</h3>
+            <p>생산 라인 운영</p>
+          </div>
+        </li>
+        <li class="tl reveal" style="--d:.1s">
+          <div class="tl__year">페어차일드 · 12년</div>
+          <div class="tl__body">
+            <h3>생산팀 과장</h3>
+            <p>생산팀 운영</p>
+          </div>
+        </li>
+        <li class="tl reveal" style="--d:.15s">
+          <div class="tl__year">온세미 · 11년</div>
+          <div class="tl__body">
+            <h3>생산 파트장</h3>
+            <p>부천 8인치 FAB 생산관리</p>
+          </div>
+        </li>
+      </ol>
+
+      <aside class="project glass reveal" style="--d:.12s">
+        <p class="project__label">주요 경력</p>
+        <h3 class="project__title">부천 온세미 8인치 FAB<br>건설부터 양산까지</h3>
+        <p class="project__desc">
+          생산관리 TFT 리더로서 라인 설립과 자동화, Ramp-up을 거쳐
+          월 8만 장 산출 기준의 양산 안정화까지 수행했습니다.
+          EPI부터 EDS까지 FAB 전공정을 현장에서 운영하며, 공정 간 연계와 생산 지표를 관리했습니다.
+        </p>
+        <ul class="project__facts">
+          <li><span>역할</span><b>생산관리 TFT 리더</b></li>
+          <li><span>범위</span><b>EPI~EDS FAB 전공정</b></li>
+          <li><span>기준</span><b>월 8만 장 산출</b></li>
+        </ul>
+        <p class="project__now">현재는 반도체 직무·공정 강의, FAB 생산관리 자문, ISO·ESG 기준 현장 점검 활동을 이어가고 있습니다.</p>
+      </aside>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= 03 강의 과정 ============================= -->
+<section class="section" id="curriculum">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num reveal">03 <i></i> 강의</p>
+      <h2 class="sec-title reveal" style="--d:.05s">강의 과정</h2>
+      <p class="sec-lead reveal" style="--d:.1s">
+        보유 강의안을 기준으로 정리한 과정입니다. 대상과 목적에 맞춰 시간·범위를 조정하고, 공정 퀴즈와 현장 사례를 함께 배치합니다.
+      </p>
+    </header>
+
+    <div class="courses reveal">
+      <table class="courses__table glass">
+        <caption class="sr-only">강의 과정별 대상, 시간, 적정 인원, 진행 형태</caption>
+        <thead>
+          <tr>
+            <th scope="col">과정</th>
+            <th scope="col">대상</th>
+            <th scope="col">시간</th>
+            <th scope="col">적정 인원</th>
+            <th scope="col">진행 형태</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <th scope="row">
+              <span class="courses__name">반도체 8대 공정·FAB 현장 실무</span>
+              <span class="courses__sub">공정 흐름과 전·후공정 연결 구조</span>
+            </th>
+            <td data-label="대상">신입·직무전환·비전공·학생</td>
+            <td data-label="시간">3시간 특강 / 1일(7h) / 2일(12h) / 3일(17h)</td>
+            <td data-label="적정 인원">30명 내외</td>
+            <td data-label="진행 형태">강의 + 8대 공정 퀴즈(80문항) + 현장 사례</td>
+          </tr>
+          <tr>
+            <th scope="row">
+              <span class="courses__name">신입사원·오퍼레이터 현장 배치</span>
+              <span class="courses__sub">현장 즉시 투입을 위한 기본기</span>
+            </th>
+            <td data-label="대상">대졸 신입·마이스터고 졸업(예정)자·오퍼레이터</td>
+            <td data-label="시간">1일(7h) ~ 3일(17h)</td>
+            <td data-label="적정 인원">30명 내외</td>
+            <td data-label="진행 형태">SOP·MES·3정5S·클린룸 안전 실무 훈련, 오조작·오입력 Zero</td>
+          </tr>
+          <tr>
+            <th scope="row">
+              <span class="courses__name">반도체 장비·후공정·물류</span>
+              <span class="courses__sub">장비 구조와 후공정·물류 자동화</span>
+            </th>
+            <td data-label="대상">장비·후공정 직무 입문자</td>
+            <td data-label="시간">17시간(7h + 7h + 3h)</td>
+            <td data-label="적정 인원">30명 내외</td>
+            <td data-label="진행 형태">세정·포토트랙·식각 장비 구조, HBM·TC본더, OHT 물류 자동화</td>
+          </tr>
+          <tr>
+            <th scope="row">
+              <span class="courses__name">ISO 9001·14001·45001 · ESG 현장 이해</span>
+              <span class="courses__sub">기준 요구사항과 현장 대응</span>
+            </th>
+            <td data-label="대상">품질·환경·안전 담당, 관리자</td>
+            <td data-label="시간">협의</td>
+            <td data-label="적정 인원">협의</td>
+            <td data-label="진행 형태">기준 요구사항 + 현장 사례, 문서·기록 점검 관점</td>
+          </tr>
+          <tr>
+            <th scope="row">
+              <span class="courses__name">FAB 생산관리 · 생산성 혁신</span>
+              <span class="courses__sub">병목 진단에서 지표 개선까지</span>
+            </th>
+            <td data-label="대상">생산·공정 관리자, 개선 담당</td>
+            <td data-label="시간">협의(자문형)</td>
+            <td data-label="적정 인원">협의</td>
+            <td data-label="진행 형태">병목 진단 → 개선 과제 정의 → 지표 검증(캐파·원가·전산화 사례)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p class="courses__note">
+        ※ 시간과 인원은 보유 강의안(17시간 참여형 강사가이드 29쪽 · 공정 실무 문제은행 110문항 · 교안 26장)을 기준으로 했습니다.
+        기관과 대상에 맞춰 시간·범위를 조정하며, 표에 없는 과정도 요청에 따라 설계합니다.
+      </p>
+      <p class="courses__cta"><a class="btn btn--ghost" href="#contact">과정·일정 문의</a></p>
+    </div>
+  </div>
+</section>
+
+<!-- ============================= 04 성과 ============================= -->
+<section class="section section--results" id="results">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num reveal">04 <i></i> 성과</p>
+      <h2 class="sec-title reveal" style="--d:.05s">생산성 향상·원가절감 혁신 사례</h2>
+      <p class="sec-lead reveal" style="--d:.1s">
+        현장에서 확인한 병목을 개선 과제로 정의하고, 개선 전후를 동일한 지표로 검증한 사례입니다. 실측값 가운데 공개가 가능한 항목만 정리했습니다.
+      </p>
+    </header>
+
+    <div class="results__feature glass reveal">
+      <div class="results__feature-copy">
+        <p class="results__kicker">2023 · 공정 운영</p>
+        <h3 class="results__title">Burn-in(WLBI) 공정 캐파 확대</h3>
+        <p class="results__desc">
+          번인(Burn-in) 공정의 운영 방식을 개선하여 처리 캐파를 35% 확대하고,
+          연간 약 13억 원의 비용을 절감했습니다.
+        </p>
+      </div>
+      <ul class="results__figures">
+        <li><b>35<em>%</em></b><span>공정 캐파 향상</span></li>
+        <li><b>약 13<em>억 원</em></b><span>연간 비용 절감</span></li>
+      </ul>
+    </div>
+
+    <ul class="results__grid">
+      <li class="result glass reveal">
+        <p class="result__val">연 $525<em>K</em></p>
+        <h3>8인치 웨이퍼 패킹 구조 개선</h3>
+        <p>이중 분할 패킹(2 Canister/lot)을 단일 Canister 구조로 전환하고 스페이서 링을 제거하여, 자재비와 포장비를 연간 $525K(2020년 기준 약 6억~7억 원) 줄였습니다.</p>
+      </li>
+      <li class="result glass reveal" style="--d:.05s">
+        <p class="result__val">79.3<em>% 단축</em></p>
+        <h3>Die Bank 재고·공급 전산화</h3>
+        <p>재고·공급 관리를 전산 체계로 전환하여 Lot 탐색 시간을 140초에서 29초로 단축했습니다. 수기 작업은 84단계에서 66단계로, 일일 비효율 시간은 283분에서 105분(63%↓)으로 감소했습니다.</p>
+      </li>
+      <li class="result glass reveal" style="--d:.1s">
+        <p class="result__val">86<em>% 단축</em></p>
+        <h3>WLBI 레시피·로트 입력 자동화</h3>
+        <p>슬롯별 수기 입력을 최소화하고 입력값 검증과 실시간 모니터링을 적용하여, 2일 기준 21분 소요되던 작업을 3분으로 단축했습니다.</p>
+      </li>
+      <li class="result glass reveal">
+        <p class="result__val">4.7<em>시간 단축/일</em></p>
+        <h3>생산라인 작업 효율·동선 개선</h3>
+        <p>현장 VOC 84건 중 70건(83%)을 해결하고 검사 구역 레이아웃과 동선을 재정비하여, 일일 작업시간을 4.7시간 단축하고 업무 효율을 21% 향상했습니다.</p>
+      </li>
+      <li class="result glass reveal" style="--d:.05s">
+        <p class="result__val">34.5<em>% 확대</em></p>
+        <h3>현장 참여 기반 생산성 지표 개선</h3>
+        <p>교대조 간담회와 5S·안전 개선 활동으로 참여 지표를 17%에서 35%로 높이고, 총 처리량을 약 34.5% 확대했습니다. DLP(일일 생산성 지표)는 21.6에서 23.6으로 개선되었습니다.</p>
+      </li>
+      <li class="result result--note glass reveal" style="--d:.1s">
+        <p class="result__val result__val--sm">원칙</p>
+        <h3>개선의 출발점은 현장</h3>
+        <p>작업자가 겪는 불편을 수집해 원인을 규명하고, 개선 이후 동일한 지표로 재측정합니다. 강의와 자문도 같은 원칙을 따릅니다.</p>
+      </li>
+    </ul>
+
+    <p class="results__note reveal">※ 수치는 개선 활동 전후 실측값이며, 세부 공정·설비·거래처 정보는 공개하지 않습니다.</p>
+  </div>
+</section>
+
+<!-- ============================= 04 자격·수상 ============================= -->
+<section class="section" id="credentials">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num reveal">05 <i></i> 자격·수상</p>
+      <h2 class="sec-title reveal" style="--d:.05s">자격과 수상</h2>
+      <p class="sec-lead reveal" style="--d:.1s">33년의 현장 경험 위에 국제 기준과 교육 분야의 자격을 더했습니다.</p>
+    </header>
+
+    <ul class="cred-grid">
+      <li class="cred glass reveal">
+        <span class="cred__year">2015</span>
+        <h3>국무총리 표창</h3>
+        <p>반도체 산업 발전 공적</p>
+      </li>
+      <li class="cred glass reveal" style="--d:.05s">
+        <span class="cred__year">자격</span>
+        <h3>ISO 9001 · 14001 · 45001</h3>
+        <p>선임심사원 (품질·환경·안전보건)</p>
+      </li>
+      <li class="cred glass reveal" style="--d:.1s">
+        <span class="cred__year">자격</span>
+        <h3>ESG 심사원</h3>
+        <p>ESG 기준 검토</p>
+      </li>
+      <li class="cred glass reveal" style="--d:.15s">
+        <span class="cred__year">이수</span>
+        <h3>한양대학교 창업멘토양성과정</h3>
+        <p>창업 멘토링 과정 이수</p>
+      </li>
+      <li class="cred glass reveal" style="--d:.2s">
+        <span class="cred__year">자격</span>
+        <h3>채용전문 면접관</h3>
+        <p>채용 면접 전문성</p>
+      </li>
+      <li class="cred glass reveal" style="--d:.25s">
+        <span class="cred__year">학위</span>
+        <h3>고려사이버대학교</h3>
+        <p>디지털경영학과 경영학사 (2008)</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- ============================= 05 진행 ============================= -->
+<section class="section section--alt" id="approach">
+  <div class="wrap">
+    <header class="sec-head">
+      <p class="sec-num reveal">06 <i></i> 진행</p>
+      <h2 class="sec-title reveal" style="--d:.05s">진행 절차</h2>
+      <p class="sec-lead reveal" style="--d:.1s">교육과 자문 모두 현장에서 확인되는 사실에서 출발하여, 진단·설계·실행의 순서로 진행합니다.</p>
+    </header>
+
+    <ol class="steps">
+      <li class="step glass reveal">
+        <span class="step__num">STEP 01 · DIAGNOSIS</span>
+        <h3>현장 진단</h3>
+        <p>교육 대상과 수준, 라인의 공정 흐름과 생산 지표를 확인하여 개선 여지와 우선순위를 판단합니다.</p>
+      </li>
+      <li class="step glass reveal" style="--d:.06s">
+        <span class="step__num">STEP 02 · DESIGN</span>
+        <h3>맞춤 설계</h3>
+        <p>과정·기간·교재, 자문 범위와 산출물을 협의하여 실행 계획으로 정리합니다.</p>
+      </li>
+      <li class="step glass reveal" style="--d:.12s">
+        <span class="step__num">STEP 03 · EXECUTION</span>
+        <h3>실행과 내재화</h3>
+        <p>교육을 진행하거나 현장을 점검하고, 개선 결과와 후속 과제를 문서로 정리해 현장에 남깁니다.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============================= 06 문의 ============================= -->
+<section class="section section--contact" id="contact">
+  <div class="wrap">
+    <div class="contact glass reveal">
+      <div class="contact__copy">
+        <p class="sec-num">07 <i></i> 문의</p>
+        <h2 class="contact__title">강의·자문 문의</h2>
+        <p class="contact__text">
+          회사명과 과정(또는 자문 범위), 희망 일정을 보내주시면 내용을 검토한 뒤 회신드립니다. 전화 문의도 가능합니다.
+        </p>
+      </div>
+      <div class="contact__action">
+        <div class="contact__item">
+          <a class="mail" href="mailto:proalismart@gmail.com">
+            <span class="mail__label">이메일</span>
+            <span class="mail__addr">proalismart@gmail.com</span>
+          </a>
+          <button class="copy" type="button" data-copy="proalismart@gmail.com" aria-label="이메일 주소 복사">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8" height="8" rx="1.6"/><path d="M11 3H3.6A.6.6 0 0 0 3 3.6V11"/></svg>
+            <span>주소 복사</span>
+          </button>
+        </div>
+        <div class="contact__item">
+          <a class="mail mail--phone" href="tel:+821026508835">
+            <span class="mail__label">휴대폰</span>
+            <span class="mail__addr">010-2650-8835</span>
+          </a>
+          <button class="copy" type="button" data-copy="010-2650-8835" aria-label="휴대폰 번호 복사">
+            <svg viewBox="0 0 16 16" aria-hidden="true"><rect x="5" y="5" width="8" height="8" rx="1.6"/><path d="M11 3H3.6A.6.6 0 0 0 3 3.6V11"/></svg>
+            <span>번호 복사</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer__in">
+    <div class="footer__id">
+      <strong>성주희</strong>
+      <span>반도체 FAB 생산·운영 33년 · 강사 · 자문</span>
+    </div>
+    <p class="footer__meta">1990.11 – 2023.08 삼성전자 · 페어차일드 · 온세미</p>
+    <p class="footer__contact">
+      <a href="tel:+821026508835">010-2650-8835</a>
+      <i aria-hidden="true">·</i>
+      <a href="mailto:proalismart@gmail.com">proalismart@gmail.com</a>
+    </p>
+    <p class="footer__copy">© 2026 성주희</p>
+  </div>
+</footer>
+
+<canvas id="gold-trail" class="gold-trail" aria-hidden="true"></canvas>
+
+<script src="ui.js?v=20261202c"></script>
+<script src="gold-trail.js?v=20261202c" defer></script>
+<script>
+  /* 3D: 데스크톱은 즉시, 모바일(폭 768px 이하)은 첫 화면 글자·버튼이 먼저 그려진 뒤
+     유휴 시점이나 첫 스크롤·터치 때 app.js를 불러옵니다. */
+  (function () {
+    var started = false;
+    function load3d() {
+      if (started) return;
+      started = true;
+      var s = document.createElement('script');
+      s.type = 'module';
+      s.src = 'app.js?v=20261202c';
+      s.onerror = function () { document.body.classList.add('no-3d'); };
+      document.body.appendChild(s);
+    }
+    window.__load3d = load3d;
+
+    if (!window.matchMedia('(max-width: 768px)').matches) { load3d(); return; }
+
+    function start() { load3d(); }
+    ['scroll', 'pointerdown', 'touchstart', 'keydown'].forEach(function (t) {
+      window.addEventListener(t, start, { passive: true, once: true });
+    });
+
+    // 첫 화면(텍스트·버튼)이 그려진 뒤에 3D를 불러옵니다.
+    function schedule() {
+      if ('requestIdleCallback' in window) { requestIdleCallback(start, { timeout: 2500 }); }
+      else { setTimeout(start, 600); }
+    }
+    if (document.readyState === 'complete') { setTimeout(schedule, 250); }
+    else { window.addEventListener('load', function () { setTimeout(schedule, 250); }); }
+
+    // 모듈을 못 불러오는 환경(예: file:// 로 바로 열기)에서는 정적 그래픽으로 대체
+    window.addEventListener('load', function () {
+      setTimeout(function () {
+        if (!document.body.classList.contains('has-3d')) document.body.classList.add('no-3d');
+      }, 6000);
+    });
+  })();
+</script>
+</body>
+</html>
