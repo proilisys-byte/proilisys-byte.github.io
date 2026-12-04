@@ -146,7 +146,7 @@ body>header,main,footer{position:relative;z-index:1}
 .btn--sm{padding:9px 16px;font-size:13px}
 
 /* ---------- hero ---------- */
-.hero{position:relative;padding:clamp(104px,13vh,150px) 0 clamp(48px,7vh,84px);min-height:100svh;
+.hero{position:relative;padding:clamp(100px,11.5vh,136px) 0 clamp(40px,5.5vh,68px);min-height:100svh;
   display:flex;flex-direction:column;justify-content:center}
 .hero__inner{width:100%;max-width:var(--max);margin:0 auto;padding:0 clamp(20px,4vw,40px);
   display:grid;grid-template-columns:minmax(0,.96fr) minmax(0,1.04fr);
@@ -174,20 +174,20 @@ h1 .hl{background:linear-gradient(96deg,#eaf3ff 4%,#9fe9ff 46%,#f0d7a4 96%);
 .hero__actions{display:flex;flex-wrap:wrap;gap:12px}
 
 /* hero: 핵심 요약(3줄) · 지표 밴드 */
-.hero__summary{margin:0 0 26px;padding-top:20px;border-top:1px solid var(--hair);max-width:57ch}
+.hero__summary{margin:0 0 22px;padding-top:16px;border-top:1px solid var(--hair);max-width:57ch}
 .hero__summary-label{display:flex;align-items:center;gap:10px;font-family:var(--mono);font-size:10px;
-  letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);margin-bottom:13px}
+  letter-spacing:.22em;text-transform:uppercase;color:var(--cyan);margin-bottom:10px}
 .hero__summary-label::after{content:"";flex:1;height:1px;
   background:linear-gradient(to right,rgba(98,228,255,.34),transparent)}
-.hero__summary ol{display:flex;flex-direction:column;gap:9px;counter-reset:sum}
+.hero__summary ol{display:flex;flex-direction:column;gap:7px;counter-reset:sum}
 .hero__summary li{counter-increment:sum;position:relative;padding-left:27px;
-  font-size:13.6px;line-height:1.68;color:var(--ink-1)}
+  font-size:13.4px;line-height:1.62;color:var(--ink-1)}
 .hero__summary li::before{content:counter(sum);position:absolute;left:0;top:.16em;width:17px;height:17px;
   display:grid;place-items:center;border-radius:5px;border:1px solid rgba(98,228,255,.3);
   background:rgba(98,228,255,.06);font-family:var(--mono);font-size:9.5px;color:var(--cyan)}
 .hero__summary b{color:var(--ink-0);font-weight:600}
 
-.hero__metrics{width:100%;max-width:var(--max);margin:clamp(22px,3.6vh,38px) auto 0;
+.hero__metrics{width:100%;max-width:var(--max);margin:clamp(16px,2.6vh,30px) auto 0;
   padding:0 clamp(20px,4vw,40px)}
 .metrics{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
 .metric{position:relative;padding:17px 20px 15px;border-radius:var(--r-md);overflow:hidden;
@@ -206,7 +206,7 @@ h1 .hl{background:linear-gradient(96deg,#eaf3ff 4%,#9fe9ff 46%,#f0d7a4 96%);
 
 /* stage */
 .hero__stage{display:flex;flex-direction:column;gap:14px;min-width:0}
-.stage__frame{position:relative;width:100%;height:clamp(340px,50vh,540px);
+.stage__frame{position:relative;width:100%;height:clamp(330px,46vh,500px);
   border-radius:var(--r-lg);overflow:hidden;
   background:radial-gradient(ellipse 70% 62% at 52% 42%,rgba(18,42,68,.85) 0%,rgba(6,11,20,.92) 62%,rgba(4,7,13,.98) 100%);
   border:1px solid var(--hair);
@@ -281,7 +281,7 @@ body.has-3d .wafer-fallback{display:none}
 .focus-card.is-switching .focus-card__title{animation:fadeUp .42s ease both}
 
 .hero__scroll{display:flex;align-items:center;justify-content:center;gap:10px;
-  margin-top:clamp(28px,5vh,48px);font-size:9.5px;letter-spacing:.32em;color:var(--ink-3)}
+  margin-top:clamp(14px,2.4vh,30px);font-size:9.5px;letter-spacing:.32em;color:var(--ink-3)}
 .hero__scroll span{width:1px;height:34px;background:linear-gradient(to bottom,transparent,var(--cyan),transparent);
   position:relative;overflow:hidden}
 .hero__scroll span::after{content:"";position:absolute;inset:0;background:var(--cyan);
