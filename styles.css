@@ -389,8 +389,13 @@ body.has-3d .wafer-fallback{display:none}
 .results__note{margin-top:18px;font-size:11.5px;line-height:1.7;color:var(--ink-3)}
 
 /* credentials */
-.cred-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
-.cred{padding:24px;border-radius:var(--r-md);transition:transform .3s,border-color .3s}
+.cred-grid{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:14px}
+.cred{grid-column:span 2;padding:24px;border-radius:var(--r-md);transition:transform .3s,border-color .3s}
+/* 카드 5장: 둘째 줄 2장을 가운데로 모아 좌우 여백을 맞춘다 */
+@media (min-width:861px){
+  .cred-grid .cred:nth-child(4){grid-column:2/4}
+  .cred-grid .cred:nth-child(5){grid-column:4/6}
+}
 .cred:hover{transform:translateY(-3px);border-color:var(--hair-2)}
 .cred__year{display:inline-block;font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;
   color:var(--gold);margin-bottom:12px;padding:3px 9px;border:1px solid rgba(216,182,115,.28);
@@ -499,6 +504,7 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .results__feature{grid-template-columns:minmax(0,1fr)}
   .results__grid{grid-template-columns:minmax(0,1fr)}
   .cred-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .cred-grid .cred{grid-column:auto}
   .steps{grid-template-columns:minmax(0,1fr)}
   .contact{grid-template-columns:minmax(0,1fr)}
   .contact__action{flex-direction:column}
