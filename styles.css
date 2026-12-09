@@ -403,6 +403,60 @@ body.has-3d .wafer-fallback{display:none}
 .courses__note{margin-top:16px;font-size:12px;line-height:1.75;color:var(--ink-3)}
 .courses__cta{margin-top:20px}
 
+/* ---------- 2026 강의 실적 ---------- */
+.record{margin-top:clamp(26px,3.4vw,40px);padding-top:clamp(24px,3vw,34px);border-top:1px solid var(--hair)}
+.record__head{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 18px;margin-bottom:16px}
+.record__title{font-size:1.06rem;font-weight:600;color:var(--ink-0);letter-spacing:-.02em}
+.record__desc{font-size:12px;line-height:1.7;color:var(--ink-3)}
+.record__list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.record__item{padding:clamp(20px,2.2vw,26px);border-radius:var(--r-md);
+  transition:transform .3s ease,border-color .3s ease}
+.record__item:hover{transform:translateY(-3px);border-color:var(--hair-2)}
+.record__tag{display:inline-block;margin-bottom:12px;padding:3px 9px;border-radius:999px;
+  border:1px solid rgba(98,228,255,.28);font-family:var(--mono);font-size:10px;
+  letter-spacing:.16em;color:var(--cyan)}
+.record__item h4{font-size:14.5px;font-weight:600;color:var(--ink-0);line-height:1.5;
+  letter-spacing:-.015em;margin-bottom:8px}
+.record__meta{font-family:var(--mono);font-size:11px;line-height:1.75;letter-spacing:.01em;
+  color:var(--gold-2);margin-bottom:9px}
+.record__item p:not(.record__meta){font-size:12.8px;line-height:1.74;color:var(--ink-2)}
+
+/* 만족도 조사 */
+.satis{margin-top:14px;padding:clamp(22px,2.6vw,32px);border-radius:var(--r-lg);
+  border-color:rgba(216,182,115,.2);
+  background:linear-gradient(150deg,rgba(34,30,21,.6),rgba(9,15,26,.6))}
+.satis__label{font-family:var(--mono);font-size:10.5px;letter-spacing:.16em;
+  color:var(--gold);margin-bottom:16px}
+.satis__stats{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.satis__stats li{padding:16px 18px;border-radius:var(--r-md);display:flex;flex-direction:column;gap:2px;
+  border:1px solid rgba(216,182,115,.2);background:rgba(216,182,115,.05)}
+.satis__stats b{font-size:clamp(1.4rem,2.2vw,1.75rem);font-weight:700;line-height:1.12;
+  color:var(--gold-2);letter-spacing:-.035em;font-variant-numeric:tabular-nums}
+.satis__stats b em{font-style:normal;font-size:.52em;font-weight:600;color:var(--gold);margin-left:1px}
+.satis__stats span{font-size:11.5px;color:var(--ink-1);letter-spacing:.01em}
+.satis__stats small{font-family:var(--mono);font-size:10.5px;color:var(--ink-3)}
+.satis__note{margin-top:14px;font-size:12px;line-height:1.75;color:var(--ink-2)}
+
+/* ---------- 언론 보도 ---------- */
+.press-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.press{display:flex;flex-direction:column;padding:clamp(22px,2.4vw,30px);border-radius:var(--r-md);
+  transition:transform .3s ease,border-color .3s ease}
+.press:hover{transform:translateY(-3px);border-color:var(--hair-2)}
+.press__top{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:14px}
+.press__outlet{font-family:var(--mono);font-size:10.5px;letter-spacing:.14em;color:var(--cyan)}
+.press__date{font-family:var(--mono);font-size:10.5px;color:var(--ink-3)}
+.press__title{font-size:15px;font-weight:600;line-height:1.5;letter-spacing:-.02em;
+  color:var(--ink-0);margin-bottom:12px}
+.press__quote{margin:0 0 12px;padding-left:14px;border-left:2px solid rgba(98,228,255,.3);
+  font-size:12.8px;line-height:1.75;color:var(--ink-1)}
+.press__meta{font-size:11.5px;color:var(--ink-3);margin-bottom:16px}
+.press__link{margin-top:auto;display:inline-flex;align-items:center;gap:7px;
+  font-size:12.5px;color:var(--cyan);letter-spacing:.01em;transition:gap .2s ease}
+.press__link svg{width:12px;height:12px;fill:none;stroke:currentColor;stroke-width:1.6;
+  stroke-linecap:round;stroke-linejoin:round}
+.press__link:hover{gap:10px}
+.press__note{margin-top:16px;font-size:11.5px;line-height:1.7;color:var(--ink-3)}
+
 /* ---------- results (성과) ---------- */
 .section--results::before{content:"";position:absolute;inset:0;pointer-events:none;
   background:
@@ -575,6 +629,9 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .cap-grid{grid-template-columns:minmax(0,1fr)}
   .results__feature{grid-template-columns:minmax(0,1fr)}
   .results__grid{grid-template-columns:minmax(0,1fr)}
+  .record__list{grid-template-columns:minmax(0,1fr)}
+  .press-grid{grid-template-columns:minmax(0,1fr)}
+  .satis__stats{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cred-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .cred-grid .cred{grid-column:auto}
   .steps{grid-template-columns:minmax(0,1fr)}
@@ -623,6 +680,9 @@ html.js .reveal.is-in{opacity:1;transform:none}
   .cred{padding:18px}
   .cred h3{font-size:13.5px}
   .cred p{font-size:12px}
+  .satis__stats{gap:10px}
+  .satis__stats li{padding:14px 15px}
+  .satis__stats b{font-size:1.35rem}
   .footer__in{flex-direction:column;align-items:flex-start;gap:8px}
   .hero__scroll{display:none}
 }
